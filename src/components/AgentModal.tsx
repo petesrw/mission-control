@@ -8,11 +8,13 @@ import type { Agent, AgentStatus } from '@/lib/types';
 interface AgentModalProps {
   agent?: Agent;
   onClose: () => void;
+  workspaceId?: string;
+  onAgentCreated?: (agentId: string) => void;
 }
 
 const EMOJI_OPTIONS = ['🤖', '🦞', '💻', '🔍', '✍️', '🎨', '📊', '🧠', '⚡', '🚀', '🎯', '🔧'];
 
-export function AgentModal({ agent, onClose }: AgentModalProps) {
+export function AgentModal({ agent, onClose, workspaceId, onAgentCreated }: AgentModalProps) {
   const { addAgent, updateAgent, agents } = useMissionControl();
   const [activeTab, setActiveTab] = useState<'info' | 'soul' | 'user' | 'agents'>('info');
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -40,7 +42,10 @@ export function AgentModal({ agent, onClose }: AgentModalProps) {
       const res = await fetch(url, {
         method,
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify({
+          ...form,
+          workspace_id: workspaceId || agent?.workspace_id || 'default',
+        }),
       });
 
       if (res.ok) {
@@ -49,6 +54,10 @@ export function AgentModal({ agent, onClose }: AgentModalProps) {
           updateAgent(savedAgent);
         } else {
           addAgent(savedAgent);
+          // Notify parent if callback provided (e.g., for inline agent creation)
+          if (onAgentCreated) {
+            onAgentCreated(savedAgent.id);
+          }
         }
         onClose();
       }

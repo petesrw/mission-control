@@ -1,8 +1,8 @@
 /**
  * File Upload API
  * Accepts file content over HTTP and saves it to the server filesystem.
- * This enables remote agents (like Charlie on M1) to create files on
- * the Mission Control server (M4).
+ * This enables remote agents to create files on
+ * the Mission Control server.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -10,7 +10,8 @@ import { writeFileSync, mkdirSync, existsSync } from 'fs';
 import path from 'path';
 
 // Base directory for all uploaded project files
-const PROJECTS_BASE = '/Users/chris/mission-control-projects';
+// Set via PROJECTS_PATH env var (e.g., ~/projects or /var/www/projects)
+const PROJECTS_BASE = (process.env.PROJECTS_PATH || '~/projects').replace(/^~/, process.env.HOME || '');
 
 interface UploadRequest {
   // Path relative to PROJECTS_BASE (e.g., "dashboard-redesign/index.html")

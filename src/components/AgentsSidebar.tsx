@@ -8,7 +8,11 @@ import { AgentModal } from './AgentModal';
 
 type FilterTab = 'all' | 'working' | 'standby';
 
-export function AgentsSidebar() {
+interface AgentsSidebarProps {
+  workspaceId?: string;
+}
+
+export function AgentsSidebar({ workspaceId }: AgentsSidebarProps) {
   const { agents, selectedAgent, setSelectedAgent, agentOpenClawSessions, setAgentOpenClawSession } = useMissionControl();
   const [filter, setFilter] = useState<FilterTab>('all');
   const [showCreateModal, setShowCreateModal] = useState(false);
@@ -180,7 +184,7 @@ export function AgentsSidebar() {
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">
                     <span className="font-medium text-sm truncate">{agent.name}</span>
-                    {agent.is_master && (
+                    {!!agent.is_master && (
                       <span className="text-xs text-mc-accent-yellow">★</span>
                     )}
                   </div>
@@ -200,7 +204,7 @@ export function AgentsSidebar() {
               </button>
 
               {/* OpenClaw Connect Button - show for master agents */}
-              {agent.is_master && (
+              {!!agent.is_master && (
                 <div className="px-2 pb-2">
                   <button
                     onClick={(e) => handleConnectToOpenClaw(agent, e)}
@@ -248,12 +252,13 @@ export function AgentsSidebar() {
 
       {/* Modals */}
       {showCreateModal && (
-        <AgentModal onClose={() => setShowCreateModal(false)} />
+        <AgentModal onClose={() => setShowCreateModal(false)} workspaceId={workspaceId} />
       )}
       {editingAgent && (
         <AgentModal
           agent={editingAgent}
           onClose={() => setEditingAgent(null)}
+          workspaceId={workspaceId}
         />
       )}
     </aside>

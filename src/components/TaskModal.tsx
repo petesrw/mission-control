@@ -1,24 +1,30 @@
 'use client';
 
 import { useState } from 'react';
-import { X, Save, Trash2, Activity, Package, Bot } from 'lucide-react';
+import { X, Save, Trash2, Activity, Package, Bot, ClipboardList, Plus } from 'lucide-react';
 import { useMissionControl } from '@/lib/store';
 import { ActivityLog } from './ActivityLog';
 import { DeliverablesList } from './DeliverablesList';
 import { SessionsList } from './SessionsList';
+import { PlanningTab } from './PlanningTab';
+import { AgentModal } from './AgentModal';
 import type { Task, TaskPriority, TaskStatus } from '@/lib/types';
 
-type TabType = 'overview' | 'activity' | 'deliverables' | 'sessions';
+type TabType = 'overview' | 'planning' | 'activity' | 'deliverables' | 'sessions';
 
 interface TaskModalProps {
   task?: Task;
   onClose: () => void;
+  workspaceId?: string;
 }
 
-export function TaskModal({ task, onClose }: TaskModalProps) {
+export function TaskModal({ task, onClose, workspaceId }: TaskModalProps) {
   const { agents, addTask, updateTask, addEvent } = useMissionControl();
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [activeTab, setActiveTab] = useState<TabType>('overview');
+  const [showAgentModal, setShowAgentModal] = useState(false);
+  const [usePlanningMode, setUsePlanningMode] = useState(false);
+  // Auto-switch to planning tab if task is in planning status
+  const [activeTab, setActiveTab] = useState<TabType>(task?.status === 'planning' ? 'planning' : 'overview');
 
   const [form, setForm] = useState({
     title: task?.title || '',
@@ -39,8 +45,11 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
 
       const payload = {
         ...form,
+        // If planning mode is enabled for new tasks, override status to 'planning'
+        status: (!task && usePlanningMode) ? 'planning' : form.status,
         assigned_agent_id: form.assigned_agent_id || null,
         due_date: form.due_date || null,
+        workspace_id: workspaceId || task?.workspace_id || 'default',
       };
 
       const res = await fetch(url, {
@@ -54,6 +63,7 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
 
         if (task) {
           updateTask(savedTask);
+          onClose();
         } else {
           addTask(savedTask);
           addEvent({
@@ -63,8 +73,28 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
             message: `New task: ${savedTask.title}`,
             created_at: new Date().toISOString(),
           });
+
+          // If planning mode is enabled, auto-generate questions and keep modal open
+          if (usePlanningMode) {
+            // Trigger question generation in background
+            fetch(`/api/tasks/${savedTask.id}/planning`, { method: 'POST' })
+              .then(() => {
+                // Update our local task reference and switch to planning tab
+                updateTask({ ...savedTask, status: 'planning' });
+              })
+              .catch(console.error);
+            
+            // Log the planning start
+            addEvent({
+              id: crypto.randomUUID(),
+              type: 'task_status_changed',
+              task_id: savedTask.id,
+              message: `📋 Planning started for: ${savedTask.title}`,
+              created_at: new Date().toISOString(),
+            });
+          }
+          onClose();
         }
-        onClose();
       }
     } catch (error) {
       console.error('Failed to save task:', error);
@@ -89,11 +119,12 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
     }
   };
 
-  const statuses: TaskStatus[] = ['inbox', 'assigned', 'in_progress', 'testing', 'review', 'done'];
+  const statuses: TaskStatus[] = ['planning', 'inbox', 'assigned', 'in_progress', 'testing', 'review', 'done'];
   const priorities: TaskPriority[] = ['low', 'normal', 'high', 'urgent'];
 
   const tabs = [
     { id: 'overview' as TabType, label: 'Overview', icon: null },
+    { id: 'planning' as TabType, label: 'Planning', icon: <ClipboardList className="w-4 h-4" /> },
     { id: 'activity' as TabType, label: 'Activity', icon: <Activity className="w-4 h-4" /> },
     { id: 'deliverables' as TabType, label: 'Deliverables', icon: <Package className="w-4 h-4" /> },
     { id: 'sessions' as TabType, label: 'Sessions', icon: <Bot className="w-4 h-4" /> },
@@ -165,6 +196,31 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
             />
           </div>
 
+          {/* Planning Mode Toggle - only for new tasks */}
+          {!task && (
+            <div className="p-3 bg-mc-bg rounded-lg border border-mc-border">
+              <label className="flex items-start gap-3 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={usePlanningMode}
+                  onChange={(e) => setUsePlanningMode(e.target.checked)}
+                  className="w-4 h-4 mt-0.5 rounded border-mc-border"
+                />
+                <div>
+                  <span className="font-medium text-sm flex items-center gap-2">
+                    <ClipboardList className="w-4 h-4 text-mc-accent" />
+                    Enable Planning Mode
+                  </span>
+                  <p className="text-xs text-mc-text-secondary mt-1">
+                    Best for complex projects that need detailed requirements. 
+                    You&apos;ll answer a few questions to define scope, goals, and constraints 
+                    before work begins. Skip this for quick, straightforward tasks.
+                  </p>
+                </div>
+              </label>
+            </div>
+          )}
+
           <div className="grid grid-cols-2 gap-4">
             {/* Status */}
             <div>
@@ -204,7 +260,13 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
             <label className="block text-sm font-medium mb-1">Assign to</label>
             <select
               value={form.assigned_agent_id}
-              onChange={(e) => setForm({ ...form, assigned_agent_id: e.target.value })}
+              onChange={(e) => {
+                if (e.target.value === '__add_new__') {
+                  setShowAgentModal(true);
+                } else {
+                  setForm({ ...form, assigned_agent_id: e.target.value });
+                }
+              }}
               className="w-full bg-mc-bg border border-mc-border rounded px-3 py-2 text-sm focus:outline-none focus:border-mc-accent"
             >
               <option value="">Unassigned</option>
@@ -213,6 +275,9 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
                   {agent.avatar_emoji} {agent.name} - {agent.role}
                 </option>
               ))}
+              <option value="__add_new__" className="text-mc-accent">
+                ➕ Add new agent...
+              </option>
             </select>
           </div>
 
@@ -227,6 +292,17 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
             />
           </div>
             </form>
+          )}
+
+          {/* Planning Tab */}
+          {activeTab === 'planning' && task && (
+            <PlanningTab 
+              taskId={task.id} 
+              onSpecLocked={() => {
+                // Refresh task data when spec is locked
+                window.location.reload();
+              }}
+            />
           )}
 
           {/* Activity Tab */}
@@ -282,6 +358,19 @@ export function TaskModal({ task, onClose }: TaskModalProps) {
           </div>
         )}
       </div>
+
+      {/* Nested Agent Modal for inline agent creation */}
+      {showAgentModal && (
+        <AgentModal
+          workspaceId={workspaceId}
+          onClose={() => setShowAgentModal(false)}
+          onAgentCreated={(agentId) => {
+            // Auto-select the newly created agent
+            setForm({ ...form, assigned_agent_id: agentId });
+            setShowAgentModal(false);
+          }}
+        />
+      )}
     </div>
   );
 }

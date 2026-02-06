@@ -1,8 +1,8 @@
 /**
  * File Download API
  * Returns file content over HTTP from the server filesystem.
- * This enables remote agents (like Charlie on M1) to read files from
- * the Mission Control server (M4).
+ * This enables remote agents to read files from
+ * the Mission Control server.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -10,7 +10,8 @@ import { readFileSync, existsSync, statSync } from 'fs';
 import path from 'path';
 
 // Base directory for all project files - must match upload endpoint
-const PROJECTS_BASE = '/Users/chris/mission-control-projects';
+// Set via PROJECTS_PATH env var (e.g., ~/projects or /var/www/projects)
+const PROJECTS_BASE = (process.env.PROJECTS_PATH || '~/projects').replace(/^~/, process.env.HOME || '');
 
 // MIME types for common file extensions
 const MIME_TYPES: Record<string, string> = {
