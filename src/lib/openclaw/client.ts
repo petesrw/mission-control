@@ -21,7 +21,7 @@ export class OpenClawClient extends EventEmitter {
     super();
     this.token = token;
     // Prevent Node.js from throwing on unhandled 'error' events
-    this.on('error', () => {});
+    this.on('error', () => { });
   }
 
   async connect(): Promise<void> {
@@ -233,11 +233,13 @@ export class OpenClawClient extends EventEmitter {
       // Timeout after 30 seconds
       setTimeout(() => {
         if (this.pendingRequests.has(id)) {
+          console.error(`[OpenClaw] Request timeout for method: ${method}, id: ${id}`);
           this.pendingRequests.delete(id);
           reject(new Error(`Request timeout: ${method}`));
         }
       }, 30000);
 
+      console.log(`[OpenClaw] Sending request: ${method}, id: ${id}`);
       this.ws!.send(JSON.stringify(message));
     });
   }
@@ -252,7 +254,11 @@ export class OpenClawClient extends EventEmitter {
   }
 
   async sendMessage(sessionId: string, content: string): Promise<void> {
-    await this.call('sessions.send', { session_id: sessionId, content });
+    await this.call('chat.send', {
+      sessionKey: sessionId,
+      idempotencyKey: crypto.randomUUID(),
+      message: content
+    });
   }
 
   async createSession(channel: string, peer?: string): Promise<OpenClawSessionInfo> {

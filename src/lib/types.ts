@@ -139,7 +139,7 @@ export interface OpenClawSession {
   updated_at: string;
 }
 
-export type ActivityType = 'spawned' | 'updated' | 'completed' | 'file_created' | 'status_changed';
+export type ActivityType = 'user_message' | 'spawned' | 'updated' | 'completed' | 'file_created' | 'status_changed' | 'comment' | 'thought' | 'tool_use' | 'tool_result';
 
 export interface TaskActivity {
   id: string;
@@ -168,7 +168,7 @@ export interface TaskDeliverable {
 // Planning types
 export type PlanningQuestionType = 'multiple_choice' | 'text' | 'yes_no';
 
-export type PlanningCategory = 
+export type PlanningCategory =
   | 'goal'
   | 'audience'
   | 'scope'
@@ -303,5 +303,9 @@ export interface SSEEvent {
     deleted?: boolean;
   } | {
     id: string;  // For task_deleted events
+  } | {
+    taskId: string;
+    activityId: string;
+    message: string;
   };
 }

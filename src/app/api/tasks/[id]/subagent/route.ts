@@ -18,7 +18,7 @@ export async function POST(
   try {
     const taskId = params.id;
     const body = await request.json();
-    
+
     const { openclaw_session_id, agent_name } = body;
 
     if (!openclaw_session_id) {
@@ -34,11 +34,11 @@ export async function POST(
     // Create a placeholder agent if agent_name is provided
     // Otherwise, we'll need to link to an existing agent
     let agentId = null;
-    
+
     if (agent_name) {
       // Check if agent already exists
       const existingAgent = db.prepare('SELECT id FROM agents WHERE name = ?').get(agent_name) as any;
-      
+
       if (existingAgent) {
         agentId = existingAgent.id;
       } else {
@@ -115,7 +115,7 @@ export async function GET(
         a.avatar_emoji as agent_avatar_emoji
       FROM openclaw_sessions s
       LEFT JOIN agents a ON s.agent_id = a.id
-      WHERE s.task_id = ? AND s.session_type = 'subagent'
+      WHERE s.task_id = ?
       ORDER BY s.created_at DESC
     `).all(taskId);
 
