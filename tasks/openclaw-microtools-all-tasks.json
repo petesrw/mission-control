@@ -1,0 +1,1296 @@
+{
+  "project": "autonomous-micro-saaS",
+  "createdAt": "2026-02-07T12:34:14.952Z",
+  "owner": "8183113882",
+  "workflow": "pixel-perfect-mass-fix-and-deploy",
+  "batchSize": 10,
+  "tasks": [
+    {
+      "id": "TOOL-001",
+      "title": "age-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-002",
+      "title": "area-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-003",
+      "title": "barcode-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-004",
+      "title": "base64-encoder-decoder",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-005",
+      "title": "biorhythm-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-006",
+      "title": "bmi-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-007",
+      "title": "bmr-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-008",
+      "title": "body-composition-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-009",
+      "title": "body-fat-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-010",
+      "title": "break-even-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-011",
+      "title": "budget-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-012",
+      "title": "business-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-013",
+      "title": "calorie-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-014",
+      "title": "car-insurance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-015",
+      "title": "car-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-016",
+      "title": "cash-flow-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-017",
+      "title": "character-counter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-018",
+      "title": "children-education-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-019",
+      "title": "color-code-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-020",
+      "title": "color-gradient-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-021",
+      "title": "compound-interest-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-022",
+      "title": "corporate-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-023",
+      "title": "countdown-timer",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-024",
+      "title": "credit-card-payoff",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-025",
+      "title": "credit-score-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-026",
+      "title": "css-minifier",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-027",
+      "title": "curl-command-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-028",
+      "title": "currency-converter-pro",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-029",
+      "title": "data-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-030",
+      "title": "date-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-031",
+      "title": "debt-payoff-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-032",
+      "title": "debt-to-income-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-033",
+      "title": "debt-to-income-ratio",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-034",
+      "title": "decimal-to-fraction",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-035",
+      "title": "discount-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-036",
+      "title": "due-date-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-037",
+      "title": "emergency-fund-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-038",
+      "title": "energy-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-039",
+      "title": "epoch-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-040",
+      "title": "expense-tracker",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-041",
+      "title": "exponential-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-042",
+      "title": "factorial-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-043",
+      "title": "final-grade-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-044",
+      "title": "fitness-age-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-045",
+      "title": "fraction-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-046",
+      "title": "gpa-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-047",
+      "title": "grade-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-048",
+      "title": "hash-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-049",
+      "title": "health-insurance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-050",
+      "title": "heart-rate-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-051",
+      "title": "home-equity-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-052",
+      "title": "hourly-to-salary-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-053",
+      "title": "html-beautifier",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-054",
+      "title": "html-to-markdown",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-055",
+      "title": "ideal-weight-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-056",
+      "title": "image-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-057",
+      "title": "income-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-058",
+      "title": "inflation-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-059",
+      "title": "inheritance-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-060",
+      "title": "investment-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-061",
+      "title": "investment-return-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-062",
+      "title": "invoice-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-063",
+      "title": "ip-address-lookup",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-064",
+      "title": "js-minifier",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-065",
+      "title": "json-formatter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-066",
+      "title": "lease-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-067",
+      "title": "life-insurance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-068",
+      "title": "loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-069",
+      "title": "loan-consolidation-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-070",
+      "title": "logarithm-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-071",
+      "title": "love-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-072",
+      "title": "margin-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-073",
+      "title": "markdown-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-074",
+      "title": "meeting-cost-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-075",
+      "title": "metabolic-age-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-076",
+      "title": "mortgage-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-077",
+      "title": "mortgage-refinance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-078",
+      "title": "mutual-fund-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-079",
+      "title": "net-worth-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-080",
+      "title": "numerology-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-081",
+      "title": "online-stopwatch",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-082",
+      "title": "overtime-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-083",
+      "title": "password-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-084",
+      "title": "paycheck-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-085",
+      "title": "pension-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-086",
+      "title": "percentage-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-087",
+      "title": "percentage-change-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-088",
+      "title": "personal-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-089",
+      "title": "pf-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-090",
+      "title": "pomodoro-timer",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-091",
+      "title": "power-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-092",
+      "title": "pregnancy-due-date-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-093",
+      "title": "pressure-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-094",
+      "title": "prime-number-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-095",
+      "title": "profit-margin-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-096",
+      "title": "property-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-097",
+      "title": "property-valuation-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-098",
+      "title": "protein-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-099",
+      "title": "pythagorean-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-100",
+      "title": "qr-code-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-101",
+      "title": "quadratic-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-102",
+      "title": "random-number-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-103",
+      "title": "ratio-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-104",
+      "title": "receipt-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-105",
+      "title": "regular-expression-tester",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-106",
+      "title": "rent-vs-buy-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-107",
+      "title": "rental-yield-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-108",
+      "title": "retirement-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-109",
+      "title": "roi-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-110",
+      "title": "roic-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-111",
+      "title": "salary-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-112",
+      "title": "sales-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-113",
+      "title": "savings-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-114",
+      "title": "savings-goal-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-115",
+      "title": "scientific-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-116",
+      "title": "sentence-counter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-117",
+      "title": "sip-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-118",
+      "title": "sleep-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-119",
+      "title": "speed-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-120",
+      "title": "sql-formatter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-121",
+      "title": "square-root-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-122",
+      "title": "statistics-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-123",
+      "title": "stock-profit-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-124",
+      "title": "student-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-125",
+      "title": "temperature-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-126",
+      "title": "text-to-speech",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-127",
+      "title": "time-card-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-128",
+      "title": "time-zone-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-129",
+      "title": "timer",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-130",
+      "title": "tip-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-131",
+      "title": "trigonometric-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-132",
+      "title": "unit-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-133",
+      "title": "unit-price-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-134",
+      "title": "unix-timestamp",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-135",
+      "title": "url-encoder-decoder",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-136",
+      "title": "uuid-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-137",
+      "title": "vat-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-138",
+      "title": "vo2-max-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-139",
+      "title": "water-intake-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-140",
+      "title": "withholding-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-141",
+      "title": "word-counter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-142",
+      "title": "xml-formatter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "TOOL-143",
+      "title": "zodiac-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    }
+  ]
+}

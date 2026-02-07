@@ -1,0 +1,1456 @@
+{
+  "project": "autonomous-micro-saaS",
+  "createdAt": "2026-02-07T11:43:00+07:00",
+  "owner": "8183113882",
+  "workflow": "pixel-perfect-mass-fix-and-deploy",
+  "batchSize": 10,
+  "tasks": [
+    {
+      "id": "T001",
+      "title": "Finish pixel-perfect: income-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 4,
+      "status": "in-progress",
+      "startedAt": "2026-02-07T18:42:00+07:00",
+      "subtasks": [
+        {
+          "id": "T001-1",
+          "title": "Design mockup (Claude 4.6) - income-tax",
+          "estimateHours": 0.5,
+          "status": "done"
+        },
+        {
+          "id": "T001-2",
+          "title": "Implement HTML/CSS template",
+          "estimateHours": 1.5,
+          "status": "in-progress"
+        },
+        {
+          "id": "T001-3",
+          "title": "Implement JS calculation logic and validation",
+          "estimateHours": 1,
+          "status": "todo"
+        },
+        {
+          "id": "T001-4",
+          "title": "Add SEO/meta/FAQ schema",
+          "estimateHours": 0.5,
+          "status": "todo"
+        },
+        {
+          "id": "T001-5",
+          "title": "Add GA & monetization slots",
+          "estimateHours": 0.25,
+          "status": "todo"
+        },
+        {
+          "id": "T001-6",
+          "title": "Smoke tests & screenshots",
+          "estimateHours": 0.25,
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "T002",
+      "title": "Finish pixel-perfect: loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 4,
+      "status": "in-progress",
+      "startedAt": "2026-02-07T18:42:00+07:00",
+      "subtasks": [
+        {
+          "id": "T002-1",
+          "title": "Design mockup (Claude 4.6) - loan-calculator",
+          "estimateHours": 0.5,
+          "status": "done"
+        },
+        {
+          "id": "T002-2",
+          "title": "Implement HTML/CSS template",
+          "estimateHours": 1.5,
+          "status": "in-progress"
+        },
+        {
+          "id": "T002-3",
+          "title": "Implement JS calculation logic and validation",
+          "estimateHours": 1,
+          "status": "todo"
+        },
+        {
+          "id": "T002-4",
+          "title": "Add SEO/meta/FAQ schema",
+          "estimateHours": 0.5,
+          "status": "todo"
+        },
+        {
+          "id": "T002-5",
+          "title": "Add GA & monetization slots",
+          "estimateHours": 0.25,
+          "status": "todo"
+        },
+        {
+          "id": "T002-6",
+          "title": "Smoke tests & screenshots",
+          "estimateHours": 0.25,
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "T003",
+      "title": "Smoke tests & screenshots for batch 1",
+      "type": "qa",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 2,
+      "status": "todo"
+    },
+    {
+      "id": "T004",
+      "title": "Commit batch 1 to repo (branch: pixel/batch-1)",
+      "type": "vcs",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "T005",
+      "title": "Audit remaining tools and prioritize top 100",
+      "type": "audit",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 3,
+      "status": "todo"
+    },
+    {
+      "id": "T006",
+      "title": "Run mass-fixer on next batch (dry-run) and prepare patch report",
+      "type": "automation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "T007",
+      "title": "Apply live fixes for approved batch (repo only)",
+      "type": "automation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 2,
+      "status": "todo"
+    },
+    {
+      "id": "T008",
+      "title": "Prepare deploy schedule (respect Vercel limits)",
+      "type": "deploy-plan",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "T009",
+      "title": "Set up daily cron: audit + RPM checker + Telegram notify",
+      "type": "cron",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "T010",
+      "title": "Document process & update MEMORY.md",
+      "type": "documentation",
+      "assignee": "agent:main",
+      "priority": "low",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "T011",
+      "title": "Add RUNNING_FULL_TH.md to docs & expose in Mission‑Control UI",
+      "type": "documentation",
+      "assignee": "agent:main",
+      "priority": "high",
+      "estimateHours": 0.5,
+      "status": "todo",
+      "notes": "Path: mission-control/docs/RUNNING_FULL_TH.md"
+    },
+    {
+      "id": "R001",
+      "title": "Finish pixel-perfect: age-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R002",
+      "title": "Finish pixel-perfect: area-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R003",
+      "title": "Finish pixel-perfect: barcode-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R004",
+      "title": "Finish pixel-perfect: base64-encoder-decoder",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R005",
+      "title": "Finish pixel-perfect: biorhythm-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R006",
+      "title": "Finish pixel-perfect: bmi-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R007",
+      "title": "Finish pixel-perfect: bmr-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R008",
+      "title": "Finish pixel-perfect: body-composition-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R009",
+      "title": "Finish pixel-perfect: body-fat-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R010",
+      "title": "Finish pixel-perfect: break-even-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R011",
+      "title": "Finish pixel-perfect: budget-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R012",
+      "title": "Finish pixel-perfect: business-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R013",
+      "title": "Finish pixel-perfect: calorie-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R014",
+      "title": "Finish pixel-perfect: car-insurance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R015",
+      "title": "Finish pixel-perfect: car-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R016",
+      "title": "Finish pixel-perfect: cash-flow-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R017",
+      "title": "Finish pixel-perfect: character-counter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R018",
+      "title": "Finish pixel-perfect: children-education-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R019",
+      "title": "Finish pixel-perfect: color-code-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R020",
+      "title": "Finish pixel-perfect: color-gradient-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R021",
+      "title": "Finish pixel-perfect: compound-interest-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R022",
+      "title": "Finish pixel-perfect: corporate-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R023",
+      "title": "Finish pixel-perfect: countdown-timer",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R024",
+      "title": "Finish pixel-perfect: credit-card-payoff",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R025",
+      "title": "Finish pixel-perfect: credit-score-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R026",
+      "title": "Finish pixel-perfect: css-minifier",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R027",
+      "title": "Finish pixel-perfect: curl-command-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R028",
+      "title": "Finish pixel-perfect: currency-converter-pro",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R029",
+      "title": "Finish pixel-perfect: data-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R030",
+      "title": "Finish pixel-perfect: date-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R031",
+      "title": "Finish pixel-perfect: debt-payoff-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R032",
+      "title": "Finish pixel-perfect: debt-to-income-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R033",
+      "title": "Finish pixel-perfect: debt-to-income-ratio",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R034",
+      "title": "Finish pixel-perfect: decimal-to-fraction",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R035",
+      "title": "Finish pixel-perfect: discount-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R036",
+      "title": "Finish pixel-perfect: due-date-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R037",
+      "title": "Finish pixel-perfect: emergency-fund-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R038",
+      "title": "Finish pixel-perfect: energy-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R039",
+      "title": "Finish pixel-perfect: epoch-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R040",
+      "title": "Finish pixel-perfect: expense-tracker",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R041",
+      "title": "Finish pixel-perfect: exponential-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R042",
+      "title": "Finish pixel-perfect: factorial-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R043",
+      "title": "Finish pixel-perfect: final-grade-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R044",
+      "title": "Finish pixel-perfect: fitness-age-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R045",
+      "title": "Finish pixel-perfect: fraction-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R046",
+      "title": "Finish pixel-perfect: gpa-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R047",
+      "title": "Finish pixel-perfect: grade-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R048",
+      "title": "Finish pixel-perfect: hash-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R049",
+      "title": "Finish pixel-perfect: health-insurance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R050",
+      "title": "Finish pixel-perfect: heart-rate-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R051",
+      "title": "Finish pixel-perfect: home-equity-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R052",
+      "title": "Finish pixel-perfect: hourly-to-salary-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R053",
+      "title": "Finish pixel-perfect: html-beautifier",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R054",
+      "title": "Finish pixel-perfect: html-to-markdown",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R055",
+      "title": "Finish pixel-perfect: ideal-weight-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R056",
+      "title": "Finish pixel-perfect: image-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R057",
+      "title": "Finish pixel-perfect: inflation-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R058",
+      "title": "Finish pixel-perfect: inheritance-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R059",
+      "title": "Finish pixel-perfect: investment-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R060",
+      "title": "Finish pixel-perfect: investment-return-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R061",
+      "title": "Finish pixel-perfect: invoice-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R062",
+      "title": "Finish pixel-perfect: ip-address-lookup",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R063",
+      "title": "Finish pixel-perfect: js-minifier",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R064",
+      "title": "Finish pixel-perfect: json-formatter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R065",
+      "title": "Finish pixel-perfect: lease-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R066",
+      "title": "Finish pixel-perfect: life-insurance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R067",
+      "title": "Finish pixel-perfect: loan-consolidation-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R068",
+      "title": "Finish pixel-perfect: logarithm-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R069",
+      "title": "Finish pixel-perfect: love-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R070",
+      "title": "Finish pixel-perfect: margin-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R071",
+      "title": "Finish pixel-perfect: markdown-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R072",
+      "title": "Finish pixel-perfect: meeting-cost-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R073",
+      "title": "Finish pixel-perfect: metabolic-age-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R074",
+      "title": "Finish pixel-perfect: mortgage-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R075",
+      "title": "Finish pixel-perfect: mortgage-refinance-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R076",
+      "title": "Finish pixel-perfect: mutual-fund-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R077",
+      "title": "Finish pixel-perfect: net-worth-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R078",
+      "title": "Finish pixel-perfect: numerology-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R079",
+      "title": "Finish pixel-perfect: online-stopwatch",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R080",
+      "title": "Finish pixel-perfect: overtime-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R081",
+      "title": "Finish pixel-perfect: password-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R082",
+      "title": "Finish pixel-perfect: paycheck-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R083",
+      "title": "Finish pixel-perfect: pension-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R084",
+      "title": "Finish pixel-perfect: percentage-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R085",
+      "title": "Finish pixel-perfect: percentage-change-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R086",
+      "title": "Finish pixel-perfect: personal-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R087",
+      "title": "Finish pixel-perfect: pf-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R088",
+      "title": "Finish pixel-perfect: pomodoro-timer",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R089",
+      "title": "Finish pixel-perfect: power-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R090",
+      "title": "Finish pixel-perfect: pregnancy-due-date-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R091",
+      "title": "Finish pixel-perfect: pressure-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R092",
+      "title": "Finish pixel-perfect: prime-number-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R093",
+      "title": "Finish pixel-perfect: profit-margin-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R094",
+      "title": "Finish pixel-perfect: property-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R095",
+      "title": "Finish pixel-perfect: property-valuation-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R096",
+      "title": "Finish pixel-perfect: protein-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R097",
+      "title": "Finish pixel-perfect: pythagorean-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R098",
+      "title": "Finish pixel-perfect: qr-code-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R099",
+      "title": "Finish pixel-perfect: quadratic-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R100",
+      "title": "Finish pixel-perfect: random-number-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R101",
+      "title": "Finish pixel-perfect: ratio-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R102",
+      "title": "Finish pixel-perfect: receipt-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R103",
+      "title": "Finish pixel-perfect: regular-expression-tester",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R104",
+      "title": "Finish pixel-perfect: rent-vs-buy-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R105",
+      "title": "Finish pixel-perfect: rental-yield-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R106",
+      "title": "Finish pixel-perfect: retirement-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R107",
+      "title": "Finish pixel-perfect: roi-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R108",
+      "title": "Finish pixel-perfect: roic-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R109",
+      "title": "Finish pixel-perfect: salary-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R110",
+      "title": "Finish pixel-perfect: sales-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R111",
+      "title": "Finish pixel-perfect: savings-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R112",
+      "title": "Finish pixel-perfect: savings-goal-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R113",
+      "title": "Finish pixel-perfect: scientific-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R114",
+      "title": "Finish pixel-perfect: sentence-counter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R115",
+      "title": "Finish pixel-perfect: sip-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R116",
+      "title": "Finish pixel-perfect: sleep-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R117",
+      "title": "Finish pixel-perfect: speed-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R118",
+      "title": "Finish pixel-perfect: sql-formatter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R119",
+      "title": "Finish pixel-perfect: square-root-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R120",
+      "title": "Finish pixel-perfect: statistics-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R121",
+      "title": "Finish pixel-perfect: stock-profit-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R122",
+      "title": "Finish pixel-perfect: student-loan-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R123",
+      "title": "Finish pixel-perfect: temperature-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R124",
+      "title": "Finish pixel-perfect: text-to-speech",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R125",
+      "title": "Finish pixel-perfect: time-card-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R126",
+      "title": "Finish pixel-perfect: time-zone-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R127",
+      "title": "Finish pixel-perfect: timer",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R128",
+      "title": "Finish pixel-perfect: tip-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R129",
+      "title": "Finish pixel-perfect: trigonometric-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R130",
+      "title": "Finish pixel-perfect: unit-converter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R131",
+      "title": "Finish pixel-perfect: unit-price-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R132",
+      "title": "Finish pixel-perfect: unix-timestamp",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R133",
+      "title": "Finish pixel-perfect: url-encoder-decoder",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R134",
+      "title": "Finish pixel-perfect: uuid-generator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R135",
+      "title": "Finish pixel-perfect: vat-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R136",
+      "title": "Finish pixel-perfect: vo2-max-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R137",
+      "title": "Finish pixel-perfect: water-intake-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R138",
+      "title": "Finish pixel-perfect: withholding-tax-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R139",
+      "title": "Finish pixel-perfect: word-counter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R140",
+      "title": "Finish pixel-perfect: xml-formatter",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    },
+    {
+      "id": "R141",
+      "title": "Finish pixel-perfect: zodiac-calculator",
+      "type": "implementation",
+      "assignee": "agent:main",
+      "priority": "medium",
+      "estimateHours": 1,
+      "status": "todo"
+    }
+  ]
+}

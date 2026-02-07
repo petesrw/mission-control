@@ -98,6 +98,14 @@ async function seed() {
   const db = getDb();
   const now = new Date().toISOString();
 
+  // Guard: don't seed if Charlie already exists
+  const existingCharlie = db.prepare(`SELECT id FROM agents WHERE name = ?`).get('Charlie');
+  if (existingCharlie && existingCharlie.id) {
+    console.log('⚠️ Seed aborted: Charlie already exists in DB (id=' + existingCharlie.id + ').');
+    closeDb();
+    return;
+  }
+
   // Create default business
   const businessId = 'default';
   db.prepare(
